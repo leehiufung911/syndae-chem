@@ -35,6 +35,12 @@ This is an ongoing effort!!!!! Expect updates/paper soon.
 [![Origins of 65,799 indexed papers. The 17 named sources account for 54,651 papers. Others account for 11,148 papers (16.9%).](assets/journals.png)](assets/journals.png)  
 [Full breakdown by journal (CSV)](assets/journals.csv)
 
+## How Ember extracted reactions
+
+[![Muse Ember 1.1 matched compound labels to structures, linked reactants to products and revisited missing structures. Its seven tools could search and read text, view and crop PDF pages, recognize drawings, convert names to SMILES and check SMILES. The example shows compound 33 on SI page 14.](assets/ember-extraction.png)](assets/ember-extraction.png)
+
+Ember pulled 86 reactions from [this SI](https://doi.org/10.1021/acs.orglett.0c02157.s001). Of the seven tools, it only called `search` and `text`.
+
 **MAJOR THANK YOU TO META FOR THE FREE WEEK OF MUSE EMBER 1.1!!!** Parsed 65,799 papers through over 11 billion tokens in a week.
 
 ![Meta usage, Dec 8–15, 2026. CA$0.00 spent.](assets/meta-usage.png)
