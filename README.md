@@ -2,12 +2,12 @@
 
 **SYN**thesis **D**ata, **A**gent-**E**xtracted
 
-[![GPT-6 Luna checks whether the title suggests a synthesis. If unsure, it reads the abstract and decides again. Yes puts the paper on the shortlist, no sets it aside and unresolved cases stay on hold. Muse Ember 1.1 uses seven tools to read the article or SI, inspect schemes and resolve structures. The example shows compound 33 on SI page 14.](assets/ember-extraction.png)](assets/ember-extraction.png)
+[![The decision model (GPT-6 Luna) checks whether the title suggests a synthesis. If unsure, it reads the abstract and decides again. Yes puts the paper on the shortlist, no sets it aside and unresolved cases stay on hold. The extraction agent (Muse Ember 1.1) uses seven tools to read the article or SI, inspect schemes and resolve structures. The example shows compound 33 on SI page 14.](assets/ember-extraction.png)](assets/ember-extraction.png)
 
 Ever wanted your agent to read hundreds of chemistry papers to help you with synthesis problems?  
 The first problem is: (Unless you pay a lot of money) agents cannot use SciFinder! (And yes, browser automation is against [ToS](https://www.cas.org/legal/academic-user-terms-of-use))
 
-I scraped 501,277 openly accessible papers from Europe PMC, Nature, Springer, HAL and university repositories and 1,231,018 SIs (mostly from ACS). So far, I've passed ~158k papers through a decision model to shortlist ones that are likely to contain synthesis, and parsed ~67k of them through agents to extract out reactions and substances.
+I scraped 501,277 openly accessible papers from Europe PMC, Nature, Springer, HAL and university repositories and 1,231,018 SIs (mostly from ACS). So far, I've passed ~158k papers through a decision model to shortlist ones that are likely to contain synthesis. I then used an extraction agent to pull reactions and substances from ~67k of them.
 
 That got me **2,028,245 reactions, 90% of which are not previously documented in other open reaction databases (ORD, ChORISO, Chemistry by Design).**
 
@@ -22,7 +22,7 @@ I also extracted substance strings (SMILES/IUPAC names) from an additional 71k p
 [![Origins of 65,799 indexed papers. The 17 named sources account for 54,651 papers. Others account for 11,148 papers (16.9%).](assets/journals.png)](assets/journals.png)\
 [Full breakdown by journal (CSV)](assets/journals.csv)
 
-[![From 1,294,744 paper IDs I selected 157,108, leaving 1,137,636 papers remaining for future screening. I added 1,035 separate imports. GPT-6 Luna classified titles as yes, no or unsure. It accepted 89,636 from titles and another 2,676 after reading 3,770 abstracts for unsure cases. Of 92,312 shortlisted papers, Muse Ember 1.1 indexed 65,799 and extracted 2,028,245 reactions and 3,779,792 substance mentions.](assets/sankey.png)](assets/sankey.png)
+[![From 1,294,744 paper IDs I selected 157,108, leaving 1,137,636 papers remaining for future screening. I added 1,035 separate imports. The decision model (GPT-6 Luna) classified titles as yes, no or unsure. It accepted 89,636 from titles and another 2,676 after reading 3,770 abstracts for unsure cases. Of 92,312 shortlisted papers, the extraction agent (Muse Ember 1.1) indexed 65,799 and extracted 2,028,245 reactions and 3,779,792 substance mentions.](assets/sankey.png)](assets/sankey.png)
 
 **BONUS: Preliminary benchmark for reaction data extraction**
 
