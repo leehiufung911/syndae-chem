@@ -2,6 +2,8 @@
 
 **SYN**thesis **D**ata, **A**gent-**E**xtracted
 
+[![GPT-6 Luna checks whether the title suggests a synthesis. If unsure, it reads the abstract and decides again. Yes puts the paper on the shortlist, no sets it aside and unresolved cases stay on hold. Muse Ember 1.1 uses seven tools to read the article or SI, inspect schemes and resolve structures. The example shows compound 33 on SI page 14.](assets/ember-extraction.png)](assets/ember-extraction.png)
+
 Ever wanted your agent to read hundreds of chemistry papers to help you with synthesis problems?  
 The first problem is: (Unless you pay a lot of money) agents cannot use SciFinder! (And yes, browser automation is against [ToS](https://www.cas.org/legal/academic-user-terms-of-use))
 
@@ -15,7 +17,16 @@ I also extracted substance strings (SMILES/IUPAC names) from an additional 71k p
 
 [Setup, example prompt and search guide](GUIDE.md) · [Suggested agent workflow](AGENTS.md) · [Data and methods](DATA.md)
 
+## Current breakdown of origin of papers
+
+[![Origins of 65,799 indexed papers. The 17 named sources account for 54,651 papers. Others account for 11,148 papers (16.9%).](assets/journals.png)](assets/journals.png)\
+[Full breakdown by journal (CSV)](assets/journals.csv)
+
 [![From 1,294,744 paper IDs I selected 157,108, leaving 1,137,636 papers remaining for future screening. I added 1,035 separate imports. GPT-6 Luna classified titles as yes, no or unsure. It accepted 89,636 from titles and another 2,676 after reading 3,770 abstracts for unsure cases. Of 92,312 shortlisted papers, Muse Ember 1.1 indexed 65,799 and extracted 2,028,245 reactions and 3,779,792 substance mentions.](assets/sankey.png)](assets/sankey.png)
+
+**BONUS: Preliminary benchmark for reaction data extraction**
+
+[![Share of 969 reviewed reactions recovered by seven agents on the same 100 papers](assets/benchmark.png)](assets/benchmark-100.csv)
 
 ## FAQ
 
@@ -30,24 +41,9 @@ A3: 90% of reactions in this database are not covered in Open Reaction Database,
 
 This is an ongoing effort!!!!! Expect updates/paper soon.
 
-## Current breakdown of origin of papers
-
-[![Origins of 65,799 indexed papers. The 17 named sources account for 54,651 papers. Others account for 11,148 papers (16.9%).](assets/journals.png)](assets/journals.png)  
-[Full breakdown by journal (CSV)](assets/journals.csv)
-
-## How Ember extracted reactions
-
-[![Muse Ember 1.1 matched compound labels to structures, linked reactants to products and revisited missing structures. Its seven tools could search and read text, view and crop PDF pages, recognize drawings, convert names to SMILES and check SMILES. The example shows compound 33 on SI page 14.](assets/ember-extraction.png)](assets/ember-extraction.png)
-
-Ember pulled 86 reactions from [this SI](https://doi.org/10.1021/acs.orglett.0c02157.s001). Of the seven tools, it only called `search` and `text`.
-
 **MAJOR THANK YOU TO META FOR THE FREE WEEK OF MUSE EMBER 1.1!!!** Parsed 65,799 papers through over 11 billion tokens in a week.
 
 ![Meta usage, Dec 8–15, 2026. CA$0.00 spent.](assets/meta-usage.png)
-
-**BONUS: Preliminary benchmark for reaction data extraction**
-
-[![Share of 969 reviewed reactions recovered by seven agents on the same 100 papers](assets/benchmark.png)](assets/benchmark-100.csv)
 
 ---
 
