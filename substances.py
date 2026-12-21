@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kevin Lee
+# SPDX-License-Identifier: MIT
+
 """Find structures extracted from tables, names or drawings. Python 3.10+, no network."""
 import argparse
 import json

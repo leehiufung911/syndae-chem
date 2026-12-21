@@ -45,6 +45,13 @@ This is an ongoing effort!!!!! Expect updates/paper soon.
 
 ![Meta usage, Dec 8–15, 2026. CA$0.00 spent.](assets/meta-usage.png)
 
+## License
+
+- **Database and documentation** — [CC BY 4.0](LICENSE-CC-BY-4.0)
+- **Python scripts** — [MIT](LICENSE-MIT)
+
+These licenses cover Kevin Lee’s contributions to SYNDAE, including the [v0.1 downloads](https://github.com/leehiufung911/syndae-chem/releases/tag/v0.1). Third-party material remains subject to its original terms.
+
 ---
 
 *“One day, after dinner, while my younger sister and I were reading the supporting information, we discovered 2,028,245 chemical reactions…”*

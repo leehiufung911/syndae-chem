@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Kevin Lee
+# SPDX-License-Identifier: MIT
+
 """Find candidate papers in the reaction index. Prints JSON. RDKit is optional."""
 import argparse, json, sqlite3, sys
 from pathlib import Path
