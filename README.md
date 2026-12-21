@@ -31,7 +31,7 @@ I also extracted substance strings (SMILES/IUPAC names) from an additional 71k p
 ## FAQ
 
 **Q1: Don't agents hallucinate or make mistakes?**  
-A1: Yes. I estimate 80-90% of substances/reactions are extracted from a given paper, with 6% having some mistake in connectivity, and 20-30% with some mistake in stereochemistry (when it exists). That being said--**The intention is not, initially, a 100% authoritatively correct reaction database. I am building a database that is good enough for agents to know what papers to retrieve and read.**
+A1: Yes. I estimate 80% of substances/reactions are extracted from a given paper, with 6% having some mistake in connectivity, and 20-30% with some mistake in stereochemistry (when it exists). That being said--**The intention is not, initially, a 100% authoritatively correct reaction database. I am building a database that is good enough for agents to know what papers to retrieve and read.**
 
 **Q2: This isn't going to leak all my data, is it?**  
 A2: This is simply a database you can download (it's currently 3.6 GB) and use completely offline. There is no AI agent included. You can use any AI agent (cloud, or local) you trust.
